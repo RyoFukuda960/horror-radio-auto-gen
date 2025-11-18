@@ -1,0 +1,71 @@
+# ホラー話の元ネタURL管理
+# 定期的にランダムで1つのURLから話を取得します
+
+horror_sources:
+  # Reddit Horror Communities
+  - url: "https://www.reddit.com/r/nosleep/top/?t=month"
+    name: "Reddit /r/nosleep"
+    category: "Horror Fiction"
+    language: "en"
+
+  - url: "https://www.reddit.com/r/LetsNotMeet/top/?t=month"
+    name: "Reddit /r/LetsNotMeet"
+    category: "True Scary Stories"
+    language: "en"
+
+  - url: "https://www.reddit.com/r/Paranormal/top/?t=month"
+    name: "Reddit /r/Paranormal"
+    category: "Paranormal Experiences"
+    language: "en"
+
+  - url: "https://www.reddit.com/r/Glitch_in_the_Matrix/top/?t=month"
+    name: "Reddit /r/Glitch_in_the_Matrix"
+    category: "Strange Occurrences"
+    language: "en"
+
+  - url: "https://www.reddit.com/r/Thetruthishere/top/?t=month"
+    name: "Reddit /r/Thetruthishere"
+    category: "True Supernatural Stories"
+    language: "en"
+
+  # Japanese Horror Sites (will be translated to English)
+  - url: "https://world-fusigi.net/tag/怖い話"
+    name: "不思議.net"
+    category: "Japanese Urban Legends & Ghost Stories"
+    language: "ja"
+
+  - url: "https://karapaia.com/archives/tag/怖い話"
+    name: "カラパイア"
+    category: "Japanese Horror Stories"
+    language: "ja"
+
+  - url: "https://nazolog.com/blog-category-10.html"
+    name: "哲学ニュースnwk"
+    category: "Japanese Horror & Occult"
+    language: "ja"
+
+  - url: "https://www.2ch.sc/search?q=怖い話"
+    name: "2ch Horror Stories"
+    category: "Japanese 2channel Horror Threads"
+    language: "ja"
+
+# Audio Settings - ElevenLabs TTS
+elevenlabs_tts:
+  model: 'eleven_turbo_v2_5'  # Fast & high quality model
+  voices:
+    # Horror narration voice - Replace with your chosen voice ID
+    # Popular horror voices:
+    # - Adam: Deep male, popular for scary Reddit stories
+    # - You can browse more at: https://elevenlabs.io/voice-library
+    The Narrator: 'pNInz6obpgDQGcFmaJgB'  # Adam - Deep, authoritative male voice
+  cache_dir: 'data/audio_files'
+  file_extension: '.mp3'
+  output_format: 'mp3_44100_128'  # High quality MP3
+
+# Radio Show Settings
+radio_settings:
+  program_name: "Midnight Horror Tales"
+  narrator_name: "The Narrator"
+  narration_style: "single"  # single: solo narration, dialogue: conversation format
+  intro_bgm: null  # Future feature
+  outro_bgm: null  # Future feature

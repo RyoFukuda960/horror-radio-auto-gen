@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Generated data (will be created fresh in Cloud Run)
+data/scripts/*
+data/audio_files/*
+data/videos/*
+data/thumbnails/*
+data/frames/*
+data/horror_output.txt
+
+# Keep CSV header
+!data/youtube_content.csv
+
+# Credentials (will be injected from Secret Manager)
+client_secrets.json
+token.pickle
+.env
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Other
+README.md
+YOUTUBE_SETUP.md
